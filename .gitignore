@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Large files - MIMIC data
+mimic-iv-clinical-database-demo-2.2/
+*.csv
+
+# Generated JSON files
+chatbot_real_data.json
+patients_list.json
+
+# OS files
+.DS_Store
+Thumbs.db
