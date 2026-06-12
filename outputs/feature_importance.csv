@@ -1,0 +1,6 @@
+feature,importance
+gender,0.2873406
+prior_ed_visits_12m,0.1940716
+prior_admissions_12m,0.18136391
+condition_count,0.17582262
+age,0.16140121

@@ -1,0 +1,2 @@
+patient_id,risk_score,risk_tier,interventions
+24,0.885,HIGH,📋 Standard care management follow-up

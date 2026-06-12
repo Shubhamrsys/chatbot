@@ -1,0 +1,4 @@
+risk_tier,Patient Count,Actual Readmission Rate,Avg Risk Score
+High,7,0.0,0.518
+Low,7,0.286,0.069
+Medium,6,0.0,0.183
